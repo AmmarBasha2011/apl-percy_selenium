@@ -24,7 +24,7 @@ pip install percy-selenium
 
 ## الكلمات اللي بتضيفها
 
-**55 عنصراً عربياً** (الدوال: 36، الثوابت: 19).
+**48 عنصراً عربياً** (الدوال: 31، الثوابت: 17).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -32,11 +32,6 @@ pip install percy-selenium
 | `بيرسي_بيرسي_سكرينشوت` | `percy.percy_screenshot` | دالة |
 | `بيرسي_بيرسي_سنابشوت` | `percy.percySnapshot` | دالة |
 | `بيرسي_دريفير_ميتاداتا_دريفير_ميتا_بيانات` | `percy.driver_metadata.DriverMetaData` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة` | `percy.cache.Cache` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_تشيك_أنواع` | `percy.cache.Cache.check_types` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_جلب_ذاكرة_مؤقتة` | `percy.cache.Cache.get_cache` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ضبط_ذاكرة_مؤقتة` | `percy.cache.Cache.set_cache` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_كلينوب_ذاكرة_مؤقتة` | `percy.cache.Cache.cleanup_cache` | دالة |
 | `بيرسي_روبوت_ليبراري_بيرسي_ليبراري` | `percy.robot_library.PercyLibrary` | دالة |
 | `بيرسي_روبوت_ليبراري_بيرسي_ليبراري_إنشاء_بيرسي_ريجيون_كيورد` | `percy.robot_library.PercyLibrary.create_percy_region_keyword` | دالة |
 | `بيرسي_روبوت_ليبراري_بيرسي_ليبراري_بيرسي_سكرينشوت_كيورد` | `percy.robot_library.PercyLibrary.percy_screenshot_keyword` | دالة |
@@ -64,8 +59,6 @@ pip install percy-selenium
 | `بيرسي_سنابشوت_يفرام_كونتيكست` | `percy.snapshot.iframe_context` | دالة |
 | `بيرسي_سنابشوت_يكسبوس_كلوسيد_شادو_روتس` | `percy.snapshot.expose_closed_shadow_roots` | دالة |
 | `بيرسي_سنابشوت_ينوميرات_يفراميس_سكريبت` | `percy.snapshot.enumerate_iframes_script` | دالة |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_CACHE_مهلة` | `percy.cache.Cache.CACHE_TIMEOUT` | ثابت |
-| `بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_مهلة_KEY` | `percy.cache.Cache.TIMEOUT_KEY` | ثابت |
 | `بيرسي_روبوت_ليبراري_ROBOT_افيلابل` | `percy.robot_library.ROBOT_AVAILABLE` | ثابت |
 | `بيرسي_روبوت_ليبراري_SDK_فيرسيون` | `percy.robot_library.SDK_VERSION` | ثابت |
 | `بيرسي_روبوت_ليبراري_بيرسي_ليبراري_ROBOT_AUTO_كيوردس` | `percy.robot_library.PercyLibrary.ROBOT_AUTO_KEYWORDS` | ثابت |
