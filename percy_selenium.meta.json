@@ -1,0 +1,42 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة",
+   "path": "percy.cache.Cache"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_تشيك_أنواع",
+   "path": "percy.cache.Cache.check_types"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_جلب_ذاكرة_مؤقتة",
+   "path": "percy.cache.Cache.get_cache"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ضبط_ذاكرة_مؤقتة",
+   "path": "percy.cache.Cache.set_cache"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_كلينوب_ذاكرة_مؤقتة",
+   "path": "percy.cache.Cache.cleanup_cache"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_CACHE_مهلة",
+   "path": "percy.cache.Cache.CACHE_TIMEOUT"
+  },
+  {
+   "name": "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_مهلة_KEY",
+   "path": "percy.cache.Cache.TIMEOUT_KEY"
+  }
+ ],
+ "words_after": 48,
+ "funcs": 31,
+ "consts": 17,
+ "import_modules": [
+  "percy",
+  "percy.driver_metadata",
+  "percy.exception",
+  "percy.robot_library",
+  "percy.snapshot"
+ ]
+}
