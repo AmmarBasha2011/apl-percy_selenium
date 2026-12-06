@@ -13,11 +13,6 @@ PERCY_SELENIUM_FUNCS = {
     "بيرسي_بيرسي_سكرينشوت": "percy.percy_screenshot",
     "بيرسي_بيرسي_سنابشوت": "percy.percySnapshot",
     "بيرسي_دريفير_ميتاداتا_دريفير_ميتا_بيانات": "percy.driver_metadata.DriverMetaData",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة": "percy.cache.Cache",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_تشيك_أنواع": "percy.cache.Cache.check_types",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_جلب_ذاكرة_مؤقتة": "percy.cache.Cache.get_cache",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_ضبط_ذاكرة_مؤقتة": "percy.cache.Cache.set_cache",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_كلينوب_ذاكرة_مؤقتة": "percy.cache.Cache.cleanup_cache",
     "بيرسي_روبوت_ليبراري_بيرسي_ليبراري": "percy.robot_library.PercyLibrary",
     "بيرسي_روبوت_ليبراري_بيرسي_ليبراري_إنشاء_بيرسي_ريجيون_كيورد": "percy.robot_library.PercyLibrary.create_percy_region_keyword",
     "بيرسي_روبوت_ليبراري_بيرسي_ليبراري_بيرسي_سكرينشوت_كيورد": "percy.robot_library.PercyLibrary.percy_screenshot_keyword",
@@ -48,8 +43,6 @@ PERCY_SELENIUM_FUNCS = {
 }
 
 PERCY_SELENIUM_CONSTS = {
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_CACHE_مهلة": "percy.cache.Cache.CACHE_TIMEOUT",
-    "بيرسي_ذاكرة_مؤقتة_ذاكرة_مؤقتة_مهلة_KEY": "percy.cache.Cache.TIMEOUT_KEY",
     "بيرسي_روبوت_ليبراري_ROBOT_افيلابل": "percy.robot_library.ROBOT_AVAILABLE",
     "بيرسي_روبوت_ليبراري_SDK_فيرسيون": "percy.robot_library.SDK_VERSION",
     "بيرسي_روبوت_ليبراري_بيرسي_ليبراري_ROBOT_AUTO_كيوردس": "percy.robot_library.PercyLibrary.ROBOT_AUTO_KEYWORDS",
@@ -69,7 +62,7 @@ PERCY_SELENIUM_CONSTS = {
     "بيرسي_سنابشوت_كلينت_INFO": "percy.snapshot.CLIENT_INFO",
 }
 
-IMPORT_MODULES = ['percy', 'percy.cache', 'percy.driver_metadata', 'percy.exception', 'percy.robot_library', 'percy.snapshot']
+IMPORT_MODULES = ["percy", "percy.driver_metadata", "percy.exception", "percy.robot_library", "percy.snapshot"]
 IMPORT_CHECK = r"(?<![\w.])(?:percy)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
