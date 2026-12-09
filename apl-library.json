@@ -1,20 +1,20 @@
 {
-  "name": "percy_selenium",
-  "package": "percy-selenium",
-  "version": "1.0.0",
-  "title": "مكتبة percy_selenium — مكتبة percy للغة APL للغة APL",
-  "description": "مكتبة percy للغة APL. كلمات عربية للغة APL تلف حزمة percy.",
-  "entry": "percy_selenium_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "percy-selenium"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "percy_selenium"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-percy_selenium"
+ "name": "percy_selenium",
+ "package": "percy-selenium",
+ "version": "1.0.0",
+ "title": "مكتبة percy_selenium للغة APL",
+ "description": "مكتبة percy للغة APL. كلمات عربية للغة APL تلف حزمة percy.",
+ "entry": "percy_selenium_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "percy-selenium"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "percy_selenium"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-percy_selenium"
 }
